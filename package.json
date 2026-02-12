@@ -1,0 +1,13 @@
+{
+  "name": "mini-fasion",
+  "version": "1.0.0",
+  "description": "Simple dress ordering website",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
